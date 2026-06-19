@@ -1,4 +1,4 @@
-# Infrastructure virtualisée — SAE3.DevCloud.04
+# Infrastructure virtualisée - SAE3.DevCloud.04
 
 **Ibrahima SOUARE** · BUT R&T Parcours DevCloud · IUT de Colmar · 2025-2026
 
